@@ -1,8 +1,281 @@
 {
- "name": "My Campaign",
- "stars": [],
- "nebs": [],
- "vorts": [],
- "fleets": [],
+ "name": "Untitled Campaign",
+ "stars": [
+  {
+   "id": "8hsihjn",
+   "name": "Vharn",
+   "desc": "A dying hive-star on the edge of the storm.",
+   "x": -420,
+   "z": 120,
+   "h": 0,
+   "col": "#ff9a5a",
+   "bodies": [
+    {
+     "id": "402gbql",
+     "type": "Planet",
+     "name": "Vharn I",
+     "orbit": 67,
+     "ang": 0.738110893963188,
+     "desc": ""
+    },
+    {
+     "id": "qw8mbyg",
+     "type": "Planet",
+     "name": "Vharn II",
+     "orbit": 114,
+     "ang": 6.141874663077741,
+     "desc": "",
+     "ctrl": "Ilyria"
+    },
+    {
+     "id": "dcekixg",
+     "type": "Planet",
+     "name": "Vharn III",
+     "orbit": 169,
+     "ang": 2.5808244683057184,
+     "desc": ""
+    },
+    {
+     "id": "8aaylvb",
+     "type": "Derelict Vessel",
+     "name": "Derelict Vessel Vekbelix",
+     "orbit": 225,
+     "ang": 4.701285550662992,
+     "desc": ""
+    }
+   ]
+  },
+  {
+   "id": "ieoq6g7",
+   "name": "Khezul",
+   "desc": "",
+   "x": 260,
+   "z": -300,
+   "h": 140,
+   "col": "#ff9a5a",
+   "bodies": [
+    {
+     "id": "qpz1dqr",
+     "type": "Planet",
+     "name": "Khezul I",
+     "orbit": 111,
+     "ang": 0.7521899940009621,
+     "desc": ""
+    },
+    {
+     "id": "to5t8g4",
+     "type": "Planet",
+     "name": "Khezul II",
+     "orbit": 197,
+     "ang": 2.6028893052277304,
+     "desc": ""
+    },
+    {
+     "id": "kgzz95e",
+     "type": "Comet",
+     "name": "Comet Golbel",
+     "orbit": 290,
+     "ang": 5.433713026431995,
+     "desc": ""
+    },
+    {
+     "id": "58v69pc",
+     "type": "Planet",
+     "name": "Khezul IV",
+     "orbit": 376,
+     "ang": 4.252003687097177,
+     "desc": ""
+    }
+   ]
+  },
+  {
+   "id": "9ljyv3f",
+   "name": "Morax",
+   "desc": "",
+   "x": 520,
+   "z": 380,
+   "h": -90,
+   "col": "#ffd27a",
+   "bodies": [
+    {
+     "id": "xx4rm7m",
+     "type": "Planet",
+     "name": "Morax I",
+     "orbit": 111,
+     "ang": 4.846537614180377,
+     "desc": ""
+    },
+    {
+     "id": "e4ngx03",
+     "type": "Anomaly",
+     "name": "Anomaly Caebel",
+     "orbit": 171,
+     "ang": 4.471758385823316,
+     "desc": ""
+    },
+    {
+     "id": "c9s2okp",
+     "type": "Planet",
+     "name": "Morax III",
+     "orbit": 260,
+     "ang": 0.9178995617213991,
+     "desc": ""
+    },
+    {
+     "id": "62zeq0h",
+     "type": "Planet",
+     "name": "Morax IV",
+     "orbit": 339,
+     "ang": 4.446969957065027,
+     "desc": ""
+    }
+   ]
+  },
+  {
+   "id": "0imbpyu",
+   "name": "Bingus",
+   "desc": "Cool Star",
+   "x": 4.718967845352836,
+   "z": 14.257926597995265,
+   "h": 250,
+   "col": "#fff1c9",
+   "bodies": [
+    {
+     "id": "np5bf30",
+     "type": "Planet",
+     "name": "Bingus I",
+     "orbit": 98,
+     "ang": 4.475209615761223,
+     "desc": ""
+    },
+    {
+     "id": "zpuqz42",
+     "type": "Planet",
+     "name": "Bingus II",
+     "orbit": 150,
+     "ang": 1.081179664020386,
+     "desc": ""
+    },
+    {
+     "id": "v6cein0",
+     "type": "Space Hulk",
+     "name": "Space Hulk Caeshasha",
+     "orbit": 231,
+     "ang": 1.1084796701933628,
+     "desc": ""
+    },
+    {
+     "id": "tqjbaku",
+     "type": "Planet",
+     "name": "Bingus IV",
+     "orbit": 325,
+     "ang": 5.451314338722301,
+     "desc": "",
+     "ctrl": "Stanky Dude"
+    },
+    {
+     "id": "z5c5je1",
+     "type": "Planet",
+     "name": "Bingus V",
+     "orbit": 381,
+     "ang": 0.3724431388278039,
+     "desc": ""
+    }
+   ]
+  }
+ ],
+ "nebs": [
+  {
+   "id": "tz7byof",
+   "name": "The Crimson Maelstrom",
+   "desc": "",
+   "x": -200,
+   "z": -250,
+   "h": 0,
+   "r": 520,
+   "color": "#ff2a4a"
+  },
+  {
+   "id": "dd5d69s",
+   "name": "Sea of Whispers",
+   "desc": "",
+   "x": 1075.0008591444796,
+   "z": 49.35026551168937,
+   "h": 0,
+   "r": 805,
+   "color": "#4a7bff"
+  },
+  {
+   "id": "gmi5les",
+   "name": "The Rotting Veil",
+   "desc": "",
+   "x": -500,
+   "z": 600,
+   "h": 0,
+   "r": 380,
+   "color": "#6fcf3a"
+  },
+  {
+   "id": "sm5c7bn",
+   "name": "Siren's Reach",
+   "desc": "",
+   "x": 200,
+   "z": 650,
+   "h": 0,
+   "r": 340,
+   "color": "#ff3fc8"
+  }
+ ],
+ "vorts": [
+  {
+   "id": "zpcoyn9",
+   "name": "The Maw of Ruin",
+   "desc": "",
+   "x": 100,
+   "z": -620,
+   "h": 0,
+   "r": 300,
+   "color": "#8a4bff"
+  }
+ ],
+ "fleets": [
+  {
+   "id": "5zokgdp",
+   "player": "Commander Voss",
+   "al": "Khorne",
+   "color": "#ff7a00",
+   "x": -380,
+   "z": 200,
+   "h": 0,
+   "dock": {
+    "t": "body",
+    "id": "qw8mbyg",
+    "sid": "8hsihjn"
+   }
+  },
+  {
+   "id": "k63acmb",
+   "player": "Ilyria",
+   "al": "Tzeentch",
+   "color": "#7fd0ff",
+   "x": 300,
+   "z": -250,
+   "h": 20
+  },
+  {
+   "id": "y8j8aqb",
+   "player": "Stanky Dude",
+   "al": "Nurgle",
+   "color": "#ffffff",
+   "x": 89.2531295456962,
+   "z": -15.739844662949622,
+   "h": 0,
+   "dock": {
+    "t": "body",
+    "id": "tqjbaku",
+    "sid": "0imbpyu"
+   }
+  }
+ ],
  "battles": []
 }
