@@ -13,10 +13,11 @@
     {
      "id": "i9iw8t4",
      "type": "Planet",
-     "name": "Forgefast",
+     "name": "Forge Khairon",
      "orbit": 77,
      "ang": 0.9091626247800093,
-     "desc": ""
+     "desc": "",
+     "ctrl": "Brotherhood of Lethe"
     },
     {
      "id": "wc2g82u",
@@ -1212,6 +1213,72 @@
    "color": "#8a4bff"
   }
  ],
- "fleets": [],
- "battles": []
+ "fleets": [
+  {
+   "id": "4v5v4pp",
+   "player": "Coldforge Vashtorr",
+   "al": "Tzeentch",
+   "color": "#ffffff",
+   "x": 343.8983079679573,
+   "z": -55.27679282534973,
+   "h": 0,
+   "dock": {
+    "t": "body",
+    "id": "i9iw8t4",
+    "sid": "l5vdozu"
+   }
+  },
+  {
+   "id": "c8unrtd",
+   "player": "Brotherhood of Lethe",
+   "al": "Undivided",
+   "color": "#ffffff",
+   "x": 201.62110436377134,
+   "z": 173.68907078063057,
+   "h": 0,
+   "dock": {
+    "t": "body",
+    "id": "i9iw8t4",
+    "sid": "l5vdozu"
+   }
+  }
+ ],
+ "battles": [
+  {
+   "id": "qy5a1x2",
+   "d": 2,
+   "m": 12,
+   "y": "2026",
+   "a": {
+    "army": "Chaos Space Marines",
+    "player": "Brotherhood of Lethe"
+   },
+   "b": {
+    "army": "Chaos Space Marines",
+    "player": "Coldforge Vashtorr"
+   },
+   "w": "a",
+   "lore": "A decisive victory lead the Brotherhood of Lethe to uproot Coldforge Vashtorr from a prime forge world rich in valuable materials. After negotiations were held aboard the vessel The Farreach, terms were had for full planetary surrender in exchange for safe passage off the planet.",
+   "loc": "b:l5vdozu:i9iw8t4",
+   "locName": "Forge Khairon (Khekormal)"
+  },
+  {
+   "id": "kl9z9j6",
+   "d": 6,
+   "m": 12,
+   "y": "2026",
+   "a": {
+    "army": "Chaos Space Marines",
+    "player": "Brotherhood of Lethe"
+   },
+   "b": {
+    "army": "Chaos Space Marines",
+    "player": "Coldforge Vashtorr"
+   },
+   "w": "b",
+   "lore": "An intensive space battle overshadowed a surprise ground invasion of Xana, the main base of operations of Coldforge Vashtorr and his army of Daemon Engines. Caught off-guard, resourceful layered defences made the invasion unsustainable and the invading Brotherhood of Lethe forces fell back to their vessels to pursue other, less-detemined forces defending other powerful artifacts.",
+   "loc": "b:u9325ni:svk5t8p",
+   "locName": "Xana (Veshra)"
+  }
+ ]
 }
