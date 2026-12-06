@@ -1,184 +1,1148 @@
 {
- "name": "Untitled Campaign",
+ "name": "Chaos in The Warp",
  "stars": [
   {
-   "id": "8hsihjn",
-   "name": "Vharn",
-   "desc": "A dying hive-star on the edge of the storm.",
-   "x": -420,
-   "z": 120,
+   "id": "l5vdozu",
+   "name": "Khekormal",
+   "desc": "",
+   "x": 414.84811992638873,
+   "z": 141.13623177461037,
    "h": 0,
-   "col": "#ff9a5a",
+   "col": "#9fc4ff",
    "bodies": [
     {
-     "id": "402gbql",
+     "id": "i9iw8t4",
      "type": "Planet",
-     "name": "Vharn I",
-     "orbit": 67,
-     "ang": 0.738110893963188,
+     "name": "Forgefast",
+     "orbit": 77,
+     "ang": 0.9091626247800093,
      "desc": ""
     },
     {
-     "id": "qw8mbyg",
-     "type": "Planet",
-     "name": "Vharn II",
-     "orbit": 114,
-     "ang": 6.141874663077741,
-     "desc": "",
-     "ctrl": "Ilyria"
-    },
-    {
-     "id": "dcekixg",
-     "type": "Planet",
-     "name": "Vharn III",
-     "orbit": 169,
-     "ang": 2.5808244683057184,
+     "id": "wc2g82u",
+     "type": "Anomaly",
+     "name": "Anomaly Golur",
+     "orbit": 165,
+     "ang": 3.52266297596923,
      "desc": ""
     },
     {
-     "id": "8aaylvb",
+     "id": "zz1z962",
+     "type": "Planet",
+     "name": "Maeleum",
+     "orbit": 215,
+     "ang": 1.723323642913346,
+     "desc": "[Tier IV] [Khorne] [Artifact] \"Wrath of The Skull Throne\"\n\nARTIFACT EFFECT: Add 1 to the roll determining who takes the first turn.\n\nPLANET DESCRIPTION: A corrupted fortress-world in the Eye of Terror that once served as the Black Legion's capital. A lost artifact of Khorne is said to dwell deep within the ruins of an ancient Black Legion stronghold."
+    },
+    {
+     "id": "xsmj6b4",
+     "type": "Warp Rift",
+     "name": "Warp Rift Vazan",
+     "orbit": 308,
+     "ang": 3.357266300058327,
+     "desc": ""
+    },
+    {
+     "id": "nih814x",
+     "type": "Gas Giant",
+     "name": "Khekormal",
+     "orbit": 360,
+     "ang": 1.1971719346102465,
+     "desc": ""
+    },
+    {
+     "id": "phg18xe",
+     "type": "Asteroid Field",
+     "name": "Asteroid Field Hogy",
+     "orbit": 550,
+     "ang": 2.262183985096661,
+     "desc": ""
+    },
+    {
+     "id": "p213pzi",
      "type": "Derelict Vessel",
-     "name": "Derelict Vessel Vekbelix",
-     "orbit": 225,
-     "ang": 4.701285550662992,
+     "name": "Derelict Signal 5206",
+     "orbit": 631,
+     "ang": 3.8752516497384693,
      "desc": ""
+    },
+    {
+     "id": "zcm0ruw",
+     "type": "Planet",
+     "name": "Torvendis",
+     "orbit": 720,
+     "ang": 4.326464002045256,
+     "desc": "[Tier III] [Khorne] \"Lash of the Bloodbound\"\n\nARTIFACT DESCRIPTION: Once per battle, select one friendly unit. Re-roll its melee Hit rolls for that Fight phase.\n\nPLANET DESCRIPTION: A jagged, war-torn Daemon World. A very powerful Khorne artifact is rumoured to be in the hands of a fierce Champion amid the world's endless wars."
     }
    ]
   },
   {
-   "id": "ieoq6g7",
-   "name": "Khezul",
+   "id": "u9325ni",
+   "name": "Veshra",
    "desc": "",
-   "x": 260,
-   "z": -300,
-   "h": 140,
-   "col": "#ff9a5a",
+   "x": -7.20914476593066,
+   "z": 590.0753377150194,
+   "h": 220,
+   "col": "#ffffff",
    "bodies": [
     {
-     "id": "qpz1dqr",
-     "type": "Planet",
-     "name": "Khezul I",
-     "orbit": 111,
-     "ang": 0.7521899940009621,
-     "desc": ""
-    },
-    {
-     "id": "to5t8g4",
-     "type": "Planet",
-     "name": "Khezul II",
-     "orbit": 197,
-     "ang": 2.6028893052277304,
-     "desc": ""
-    },
-    {
-     "id": "kgzz95e",
+     "id": "tf80bug",
      "type": "Comet",
-     "name": "Comet Golbel",
-     "orbit": 290,
-     "ang": 5.433713026431995,
+     "name": "Comet Ixcaezan",
+     "orbit": 50,
+     "ang": 6.116554728208165,
      "desc": ""
     },
     {
-     "id": "58v69pc",
+     "id": "svk5t8p",
      "type": "Planet",
-     "name": "Khezul IV",
-     "orbit": 376,
-     "ang": 4.252003687097177,
+     "name": "Xana",
+     "orbit": 166,
+     "ang": 4.154536044310959,
+     "desc": "[Tier I] [Nurgle] [Artifact] \"Affliction of Festering Flesh\"\n\nARTIFACT DESCRIPTION: Worsen Weapon Skill by 1.\n\nPLANET DESCRIPTION: A corrupted Dark Mechanicum forge world that supplies hellish war machines to Chaos forces. Reports suggest a Nurgle artifact is contained within an abandoned Dark Mechanicum biological laboratory."
+    },
+    {
+     "id": "r58cqdm",
+     "type": "Anomaly",
+     "name": "Anomaly Korcaecae",
+     "orbit": 250,
+     "ang": 2.764113424684451,
+     "desc": ""
+    },
+    {
+     "id": "m7cfv2m",
+     "type": "Planet",
+     "name": "Polaris",
+     "orbit": 289,
+     "ang": 4.66051796513595,
+     "desc": ""
+    },
+    {
+     "id": "rsmo9s5",
+     "type": "Asteroid Field",
+     "name": "Asteroid Field Mortyr",
+     "orbit": 383,
+     "ang": 4.63337576901662,
+     "desc": ""
+    },
+    {
+     "id": "5rizszv",
+     "type": "Planet",
+     "name": "Kaphyrin",
+     "orbit": 454,
+     "ang": 0.9649764395758104,
+     "desc": ""
+    },
+    {
+     "id": "v334a97",
+     "type": "Asteroid Field",
+     "name": "Asteroid Field Hegladar",
+     "orbit": 130,
+     "ang": 3.6131928584976394,
+     "desc": ""
+    },
+    {
+     "id": "25cfive",
+     "type": "Derelict Vessel",
+     "name": "Derelict Signal XXXX",
+     "orbit": 511,
+     "ang": 2.385704879171652,
      "desc": ""
     }
    ]
   },
   {
-   "id": "9ljyv3f",
-   "name": "Morax",
+   "id": "di3xsjc",
+   "name": "Morashan",
    "desc": "",
-   "x": 520,
-   "z": 380,
-   "h": -90,
+   "x": 94.37417798959896,
+   "z": -254.52372633200815,
+   "h": 300,
+   "col": "#c9a0ff",
+   "bodies": [
+    {
+     "id": "vshidtt",
+     "type": "Comet",
+     "name": "Comet Belmal",
+     "orbit": 50,
+     "ang": 2.3179475983178635,
+     "desc": ""
+    },
+    {
+     "id": "j9d1xv5",
+     "type": "Space Hulk",
+     "name": "Space Hulk Caeul",
+     "orbit": 190,
+     "ang": 3.477863222327939,
+     "desc": ""
+    },
+    {
+     "id": "0pveywj",
+     "type": "Asteroid Field",
+     "name": "Asteroid Field Ixvava",
+     "orbit": 271,
+     "ang": 4.2124784317362245,
+     "desc": ""
+    },
+    {
+     "id": "t5pvo5v",
+     "type": "Planet",
+     "name": "Sicarus",
+     "orbit": 363,
+     "ang": 5.382819286927004,
+     "desc": "[Tier II] [Tzeentch] [Artifact] \"Eye of the Thousand Destinies\"\n\nARTIFACT EFFECT: The Warlord may re-roll failed Leadership tests.\n\nPLANET DESCRIPTION: The cathedral-covered Daemon World of Lorgar and the Word Bearers."
+    },
+    {
+     "id": "yyyxk7s",
+     "type": "Planet",
+     "name": "Vekkor I",
+     "orbit": 415,
+     "ang": 4.277303424461754,
+     "desc": ""
+    },
+    {
+     "id": "9q0m3dn",
+     "type": "Space Hulk",
+     "name": "Space Hulk Khetharul",
+     "orbit": 501,
+     "ang": 4.001177782595589,
+     "desc": ""
+    },
+    {
+     "id": "5fp0whn",
+     "type": "Planet",
+     "name": "Lingaros",
+     "orbit": 675,
+     "ang": 5.68884416287682,
+     "desc": ""
+    },
+    {
+     "id": "cvqtzow",
+     "type": "Planet",
+     "name": "Vekkor II",
+     "orbit": 750,
+     "ang": 3.5431131212737155,
+     "desc": ""
+    },
+    {
+     "id": "9ak6g3l",
+     "type": "Comet",
+     "name": "Comet Pincer",
+     "orbit": 60,
+     "ang": 5.842756651157902,
+     "desc": ""
+    },
+    {
+     "id": "gf9sfw4",
+     "type": "Space Station",
+     "name": "Coda Station",
+     "orbit": 430,
+     "ang": 3.5878746453910897,
+     "desc": ""
+    }
+   ]
+  },
+  {
+   "id": "tzog1z5",
+   "name": "Morulcae",
+   "desc": "",
+   "x": -1503.77271745869,
+   "z": -502.2947171815275,
+   "h": 75,
+   "col": "#9fc4ff",
+   "bodies": [
+    {
+     "id": "irms3kh",
+     "type": "Asteroid Field",
+     "name": "Asteroid Field Buetania",
+     "orbit": 110,
+     "ang": 5.3681373157728665,
+     "desc": ""
+    },
+    {
+     "id": "iv0ddpx",
+     "type": "Planet",
+     "name": "Bubonicus",
+     "orbit": 133,
+     "ang": 0.4889757164822962,
+     "desc": "[Tier II] [Nurgle] [Artifact] \"Chalice of the Eternal Pox\"\n\nARTIFACT EFFECT: Improve the Warlod's Invulnerable Save and Feel No Pain by 1. \n\nPLANET DESCRIPTION: A Nurgle-tainted world of boiling blood lakes and floating spheres of fire, ruled by the Daemon Prince Bubonicus.\n"
+    },
+    {
+     "id": "eiw14z3",
+     "type": "Derelict Vessel",
+     "name": "Derelict Signal 7799",
+     "orbit": 227,
+     "ang": 3.1099820203975392,
+     "desc": ""
+    },
+    {
+     "id": "3okxokn",
+     "type": "Gas Giant",
+     "name": "Memidyr",
+     "orbit": 282,
+     "ang": 3.3145620907233098,
+     "desc": ""
+    }
+   ]
+  },
+  {
+   "id": "t9slpms",
+   "name": "Ulnox",
+   "desc": "",
+   "x": -980.8639131906544,
+   "z": 1198.119715502146,
+   "h": -175,
    "col": "#ffd27a",
    "bodies": [
     {
-     "id": "xx4rm7m",
+     "id": "88bx1ge",
      "type": "Planet",
-     "name": "Morax I",
-     "orbit": 111,
-     "ang": 4.846537614180377,
+     "name": "Oliensis",
+     "orbit": 104,
+     "ang": 0.8158576500681926,
+     "desc": "[Tier I] [Slaanesh] [Artifact] \"Curse of Sensation\"\n\nARTIFACT EFFECT: Subtract 1 from Leadership Test Rolls.\n\nPLANET DESCRIPTION: A bizarre Slaaneshi world shaped like an impossibly massive, curled-up humanoid figure."
+    },
+    {
+     "id": "lwwzo4g",
+     "type": "Planet",
+     "name": "Ulnox II",
+     "orbit": 192,
+     "ang": 3.578749032893621,
      "desc": ""
     },
     {
-     "id": "e4ngx03",
+     "id": "gkunixr",
+     "type": "Space Station",
+     "name": "Space Station Belixzan",
+     "orbit": 245,
+     "ang": 0.8197999017170434,
+     "desc": ""
+    },
+    {
+     "id": "80zx7ai",
+     "type": "Planet",
+     "name": "Ulnox IV",
+     "orbit": 360,
+     "ang": 2.01483501370803,
+     "desc": ""
+    },
+    {
+     "id": "gos1sk0",
      "type": "Anomaly",
-     "name": "Anomaly Caebel",
-     "orbit": 171,
-     "ang": 4.471758385823316,
-     "desc": ""
-    },
-    {
-     "id": "c9s2okp",
-     "type": "Planet",
-     "name": "Morax III",
-     "orbit": 260,
-     "ang": 0.9178995617213991,
-     "desc": ""
-    },
-    {
-     "id": "62zeq0h",
-     "type": "Planet",
-     "name": "Morax IV",
-     "orbit": 339,
-     "ang": 4.446969957065027,
+     "name": "Anomaly Penlias",
+     "orbit": 398,
+     "ang": 4.109825113995839,
      "desc": ""
     }
    ]
   },
   {
-   "id": "0imbpyu",
-   "name": "Bingus",
-   "desc": "Cool Star",
-   "x": 4.718967845352836,
-   "z": 14.257926597995265,
-   "h": 250,
+   "id": "l8pq9nc",
+   "name": "The Black Sun",
+   "desc": "",
+   "x": -33.61296934143826,
+   "z": 500.42111361811345,
+   "h": 180,
+   "col": "#000000",
+   "bodies": [
+    {
+     "id": "pvu7pl7",
+     "type": "Planet",
+     "name": "Obliniar",
+     "orbit": 112,
+     "ang": 1.7915820525903687,
+     "desc": ""
+    },
+    {
+     "id": "5xi8mgj",
+     "type": "Planet",
+     "name": "Medrengard",
+     "orbit": 202,
+     "ang": 0.2685650736414074,
+     "desc": "[Tier II] [Khorne] [Artifact] \"Gauntlets of the Brass Citadel\"\n\nARTIFACT EFFECT: Add 1 to the Warlord's melee Hit rolls.\n\nPLANET DESCRIPTION: A bleak fortress-world ruled by the Daemon Primarch Perturabo and the Iron Warriors beneath a black sun."
+    },
+    {
+     "id": "4g3j9cg",
+     "type": "Gas Giant",
+     "name": "Kavalone",
+     "orbit": 266,
+     "ang": 1.9557193959703758,
+     "desc": ""
+    },
+    {
+     "id": "x0dtjli",
+     "type": "Comet",
+     "name": "Comet Myandra",
+     "orbit": 600,
+     "ang": 3.389338144314039,
+     "desc": ""
+    }
+   ]
+  },
+  {
+   "id": "ht5yh6c",
+   "name": "Boperid",
+   "desc": "",
+   "x": -805.6198963436807,
+   "z": -663.1630344700246,
+   "h": -143,
    "col": "#fff1c9",
    "bodies": [
     {
-     "id": "np5bf30",
+     "id": "qtvr8vu",
      "type": "Planet",
-     "name": "Bingus I",
-     "orbit": 98,
-     "ang": 4.475209615761223,
+     "name": "Meblidon",
+     "orbit": 106,
+     "ang": 0.1763800569332489,
      "desc": ""
     },
     {
-     "id": "zpuqz42",
-     "type": "Planet",
-     "name": "Bingus II",
-     "orbit": 150,
-     "ang": 1.081179664020386,
+     "id": "9xuok99",
+     "type": "Warp Rift",
+     "name": "Warp Rift Meblina",
+     "orbit": 161,
+     "ang": 3.3611444389133625,
      "desc": ""
     },
     {
-     "id": "v6cein0",
+     "id": "fd92d6r",
+     "type": "Planet",
+     "name": "The Plague Planet",
+     "orbit": 270,
+     "ang": 4.56667258777377,
+     "desc": "[Tier IV] [Nurgle] [Artifact] \"Sceptre of the Plaguefather\"\n\nARTIFACT EFFECT: Gain 1 additional Command Point during the first battle round.\n\nPLANET DESCRIPTION: Mortarion’s rotting, disease-choked realm and the base of the Death Guard. An ancient artifact lays entombed beneath a pestilent cathedral dedicated to the Plague God."
+    },
+    {
+     "id": "cumogz2",
+     "type": "Anomaly",
+     "name": "Anomaly Ixkorzan",
+     "orbit": 319,
+     "ang": 5.782224269263313,
+     "desc": ""
+    },
+    {
+     "id": "7ck6ufj",
+     "type": "Planet",
+     "name": "Klogdara",
+     "orbit": 500,
+     "ang": 1.3263392481848075,
+     "desc": ""
+    }
+   ]
+  },
+  {
+   "id": "r5vwzwj",
+   "name": "Tyrurgol",
+   "desc": "",
+   "x": -115.1771055932712,
+   "z": 1211.4843319951492,
+   "h": -50,
+   "col": "#9fc4ff",
+   "bodies": [
+    {
+     "id": "jzpbysb",
+     "type": "Asteroid Field",
+     "name": "Asteroid Field Vektyrkhe",
+     "orbit": 70,
+     "ang": 2.1684934178306388,
+     "desc": ""
+    },
+    {
+     "id": "yqy2cl7",
+     "type": "Planet",
+     "name": "Tyrurgol I",
+     "orbit": 122,
+     "ang": 2.571130167184995,
+     "desc": ""
+    },
+    {
+     "id": "1bgishq",
+     "type": "Gas Giant",
+     "name": "Tyrurgol II",
+     "orbit": 170,
+     "ang": 5.389085096341028,
+     "desc": ""
+    },
+    {
+     "id": "orrp9ug",
+     "type": "Planet",
+     "name": "Tyrurgol III",
+     "orbit": 450,
+     "ang": 6.081779869555253,
+     "desc": ""
+    },
+    {
+     "id": "8xbgvhj",
+     "type": "Derelict Vessel",
+     "name": "Derelict Signal 1115",
+     "orbit": 250,
+     "ang": 2.585860760779675,
+     "desc": ""
+    },
+    {
+     "id": "6lmad7e",
+     "type": "Planet",
+     "name": "Eidolon",
+     "orbit": 400,
+     "ang": 6.042396441222844,
+     "desc": "[Tier II] [Slaanesh] [Artifact] \"Talisman of Ecstatic Swiftness\"\n\nARTIFACT EFFECT: Add 1\" to the Warlord's Movement Characteristic.\n\nPLANET DESCRIPTION: A fragmented Slaaneshi Daemon World composed of floating continents held together by chains and sorcery. A dark talisman of immense power is stated to exist within a suspended temple upon one of the world's floating continents."
+    }
+   ]
+  },
+  {
+   "id": "c88f87u",
+   "name": "Vekranzan",
+   "desc": "",
+   "x": 542.151233665109,
+   "z": -635.8921550748701,
+   "h": -150,
+   "col": "#c9a0ff",
+   "bodies": [
+    {
+     "id": "w57aau5",
+     "type": "Warp Rift",
+     "name": "Warp Rift Malurbel",
+     "orbit": 68,
+     "ang": 1.468131930993508,
+     "desc": ""
+    },
+    {
+     "id": "vp1ujw0",
+     "type": "Asteroid Field",
+     "name": "Asteroid Field Zanva",
+     "orbit": 131,
+     "ang": 2.1606381011322404,
+     "desc": ""
+    },
+    {
+     "id": "0sp82bq",
+     "type": "Planet",
+     "name": "Vekranzan III",
+     "orbit": 187,
+     "ang": 1.652454833118151,
+     "desc": ""
+    },
+    {
+     "id": "e5r59z6",
+     "type": "Gas Giant",
+     "name": "Vekranzan IV",
+     "orbit": 277,
+     "ang": 1.790952946473291,
+     "desc": ""
+    },
+    {
+     "id": "o0kecxo",
+     "type": "Derelict Vessel",
+     "name": "Derelict Signal 3480",
+     "orbit": 260,
+     "ang": 5.066150079772353,
+     "desc": ""
+    }
+   ]
+  },
+  {
+   "id": "673xkdo",
+   "name": "Shathar",
+   "desc": "",
+   "x": -45.94090581843898,
+   "z": -615.1125398114158,
+   "h": 45,
+   "col": "#c9a0ff",
+   "bodies": [
+    {
+     "id": "6chnm3c",
+     "type": "Comet",
+     "name": "Comet Tharulva",
+     "orbit": 101,
+     "ang": 0.09243051318385409,
+     "desc": ""
+    },
+    {
+     "id": "v2m8g1j",
+     "type": "Planet",
+     "name": "Shathar I",
+     "orbit": 193,
+     "ang": 2.711711928060675,
+     "desc": ""
+    },
+    {
+     "id": "ju14fgm",
+     "type": "Planet",
+     "name": "Shathar II",
+     "orbit": 247,
+     "ang": 5.999009055743409,
+     "desc": ""
+    },
+    {
+     "id": "veu1lfp",
+     "type": "Gas Giant",
+     "name": "Shathar IV",
+     "orbit": 314,
+     "ang": 4.276162415148186,
+     "desc": ""
+    },
+    {
+     "id": "2pk9gew",
+     "type": "Comet",
+     "name": "Comet Zanbelvek",
+     "orbit": 372,
+     "ang": 0.7495551311567443,
+     "desc": ""
+    },
+    {
+     "id": "s9rub1c",
+     "type": "Planet",
+     "name": "Sublime",
+     "orbit": 439,
+     "ang": 4.22412350831229,
+     "desc": "[Tier III] [Slaanesh] [Artifact] \"Rosary of Forbidden Ecstasy\"\n\nARTIFACT EFFECT: Once per battle, re-roll one Charge roll for free.\n\nPLANET DESCRIPTION: A neutral trade hub inside the Eye of Terror where Traitor warbands barter slaves, weapons, and souls. Recent intelligence suggests a critically important Slaanesh artifact is actively trading hands on this planet... for now."
+    }
+   ]
+  },
+  {
+   "id": "nehc90i",
+   "name": "Tharmor",
+   "desc": "",
+   "x": 1018.8071865652861,
+   "z": 826.9142803499844,
+   "h": -50,
+   "col": "#c9a0ff",
+   "bodies": [
+    {
+     "id": "2dgldbs",
+     "type": "Planet",
+     "name": "Tharmor I",
+     "orbit": 88,
+     "ang": 3.988851172216079,
+     "desc": ""
+    },
+    {
+     "id": "xi4zl4q",
+     "type": "Planet",
+     "name": "Sortiarius",
+     "orbit": 140,
+     "ang": 3.1917925718205584,
+     "desc": "[Tier IV] [Tzeentch] [Artifact] \"Codex of Unwritten Fate\"\n\nARTIFACT EFFECT: Redeploy D3 friendly units after deployment has concluded. Hidden within the impossible libraries of the Thousand Sons.\n\nPLANET DESCRIPTION: The shifting, impossible homeworld of Magnus the Red and the Thousand Sons."
+    },
+    {
+     "id": "ii36w9n",
+     "type": "Asteroid Field",
+     "name": "Asteroid Field Zanbel",
+     "orbit": 220,
+     "ang": 3.667774574669967,
+     "desc": ""
+    },
+    {
+     "id": "3koivcm",
+     "type": "Space Station",
+     "name": "Therusa Station",
+     "orbit": 307,
+     "ang": 2.311299899431011,
+     "desc": ""
+    },
+    {
+     "id": "qec1myr",
+     "type": "Gas Giant",
+     "name": "Tharmor II",
+     "orbit": 388,
+     "ang": 3.2602079362377085,
+     "desc": ""
+    },
+    {
+     "id": "0x9ktgy",
+     "type": "Planet",
+     "name": "Tharmor III",
+     "orbit": 460,
+     "ang": 2.6541417900037856,
+     "desc": ""
+    },
+    {
+     "id": "m7lr9nj",
+     "type": "Planet",
+     "name": "Tharmor IV",
+     "orbit": 518,
+     "ang": 4.902050080602481,
+     "desc": ""
+    }
+   ]
+  },
+  {
+   "id": "i2pej5d",
+   "name": "Ashmal",
+   "desc": "",
+   "x": 430.7203749923064,
+   "z": 603.7678971437832,
+   "h": -290,
+   "col": "#ff9a5a",
+   "bodies": [
+    {
+     "id": "xt3bcsl",
+     "type": "Planet",
+     "name": "New Badab",
+     "orbit": 92,
+     "ang": 0.6753491334659587,
+     "desc": "[Tier I] [Khorne] [Artifact] \"Curse of Unbridled Rage\"\n\nARTIFACT EFFECT: Subtract from Charge Roles.\n\nPLANET DESCRIPTION: The Maelstrom stronghold of Huron Blackheart and the Red Corsairs."
+    },
+    {
+     "id": "lk6t2ek",
+     "type": "Warp Rift",
+     "name": "Warp Rift Ulran",
+     "orbit": 157,
+     "ang": 4.0349434425259,
+     "desc": ""
+    },
+    {
+     "id": "ww5fvwp",
+     "type": "Planet",
+     "name": "Adrian's Reach",
+     "orbit": 205,
+     "ang": 1.6234192731889356,
+     "desc": ""
+    },
+    {
+     "id": "ocn9f5j",
      "type": "Space Hulk",
-     "name": "Space Hulk Caeshasha",
-     "orbit": 231,
-     "ang": 1.1084796701933628,
+     "name": "Space Hulk Ranthar",
+     "orbit": 283,
+     "ang": 6.196246941789963,
      "desc": ""
     },
     {
-     "id": "tqjbaku",
-     "type": "Planet",
-     "name": "Bingus IV",
-     "orbit": 325,
-     "ang": 5.451314338722301,
-     "desc": "",
-     "ctrl": "Stanky Dude"
+     "id": "d6wqqil",
+     "type": "Gas Giant",
+     "name": "Kratep",
+     "orbit": 400,
+     "ang": 1.7506874852187202,
+     "desc": ""
     },
     {
-     "id": "z5c5je1",
+     "id": "vj1oiib",
+     "type": "Asteroid Field",
+     "name": "Asteroid Field Khezan",
+     "orbit": 260,
+     "ang": 4.335549795739815,
+     "desc": ""
+    }
+   ]
+  },
+  {
+   "id": "iojz98k",
+   "name": "Tharsha",
+   "desc": "",
+   "x": 1006.8546359345918,
+   "z": -219.00985234341954,
+   "h": -125,
+   "col": "#c9a0ff",
+   "bodies": [
+    {
+     "id": "mpfbbwo",
      "type": "Planet",
-     "name": "Bingus V",
-     "orbit": 381,
-     "ang": 0.3724431388278039,
+     "name": "Tharsha I",
+     "orbit": 90,
+     "ang": 3.1557483198892435,
+     "desc": ""
+    },
+    {
+     "id": "j9trs7d",
+     "type": "Comet",
+     "name": "Comet Golkor",
+     "orbit": 143,
+     "ang": 5.188615121402855,
+     "desc": ""
+    },
+    {
+     "id": "7fxa9tf",
+     "type": "Planet",
+     "name": "Contrition",
+     "orbit": 130,
+     "ang": 0.06972572778920803,
+     "desc": "[Tier III] [Nurgle] [Artifact] \"Shroud of Putrescent Flesh\"\n\nARTIFACT DESCRIPTION: Once per battle, during any phase, select one friendly unit. Add 1 to its armour saving throws until the end of that phase.\n\nPLANET DESCRIPTION: A city-covered Daemon World in the Screaming Vortex divided into four warring sectors for each Chaos God."
+    },
+    {
+     "id": "d7lrroh",
+     "type": "Space Station",
+     "name": "Space Station Rannox",
+     "orbit": 310,
+     "ang": 2.854333737569181,
+     "desc": ""
+    },
+    {
+     "id": "15qh732",
+     "type": "Planet",
+     "name": "Crucible",
+     "orbit": 391,
+     "ang": 4.369735815510978,
+     "desc": "[Tier I] [Tzeentch] [Artifact] \"Curse of Fractured Sight\"\n\nARTIFACT EFFECTS: Worsen Ballistic Skill by 1.\n\nPLANET DESCRIPTION: A shifting world deep in the Screaming Vortex that physically reshapes itself depending on which Chaos God holds sway."
+    },
+    {
+     "id": "36ytecz",
+     "type": "Space Hulk",
+     "name": "Space Hulk Sheargon",
+     "orbit": 420,
+     "ang": 3.839724354387525,
+     "desc": ""
+    },
+    {
+     "id": "ap5uo93",
+     "type": "Warp Rift",
+     "name": "Warp Rift Iados",
+     "orbit": 800,
+     "ang": 5.928072441834099,
+     "desc": ""
+    }
+   ]
+  },
+  {
+   "id": "8ri381f",
+   "name": "Urva",
+   "desc": "",
+   "x": 1324.839971747684,
+   "z": 408.50716816624544,
+   "h": 180,
+   "col": "#6af4ff",
+   "bodies": [
+    {
+     "id": "881sk5w",
+     "type": "Planet",
+     "name": "Urva Major",
+     "orbit": 91,
+     "ang": 1.0192521248930735,
+     "desc": ""
+    },
+    {
+     "id": "yqhvyrx",
+     "type": "Planet",
+     "name": "Kyren",
+     "orbit": 159,
+     "ang": 0.21084499465579454,
+     "desc": "[Tier III] [Tzeentch] [Artifact] \"Staff of the Shifting Convergence\"\n\nARTIFACT EFFECT: Once per battle, select one friendly unit. Re-roll its shooting Hit rolls for that Shooting phase.\n\nPLANET DESCRIPTION: A crystalline Daemon World inside the Maelstrom twisted by Tzeentch. "
+    },
+    {
+     "id": "8oelax4",
+     "type": "Anomaly",
+     "name": "Anoaly Hetrix",
+     "orbit": 150,
+     "ang": 0.5934119456780721,
+     "desc": ""
+    },
+    {
+     "id": "nw2st6t",
+     "type": "Gas Giant",
+     "name": "Eclisa",
+     "orbit": 333,
+     "ang": 6.115441142320702,
+     "desc": ""
+    },
+    {
+     "id": "38g39dm",
+     "type": "Anomaly",
+     "name": "Anomaly Myntrax",
+     "orbit": 170,
+     "ang": 6.19591884457987,
+     "desc": ""
+    },
+    {
+     "id": "desp3oo",
+     "type": "Derelict Vessel",
+     "name": "Derelict Signal 2888",
+     "orbit": 420,
+     "ang": 0.45765905206887053,
+     "desc": ""
+    }
+   ]
+  },
+  {
+   "id": "a7m6ih9",
+   "name": "Maltharnox",
+   "desc": "",
+   "x": 387.0178998550814,
+   "z": -1069.4209870816244,
+   "h": 150,
+   "col": "#fff1c9",
+   "bodies": []
+  },
+  {
+   "id": "gy1hxth",
+   "name": "Ranshatyr",
+   "desc": "",
+   "x": 153.07321630674772,
+   "z": -1618.0791742351205,
+   "h": -40,
+   "col": "#ff6a6a",
+   "bodies": []
+  },
+  {
+   "id": "3rwkway",
+   "name": "Mornox",
+   "desc": "",
+   "x": 986.6347072954784,
+   "z": -1371.6538245711886,
+   "h": -250,
+   "col": "#ff6a6a",
+   "bodies": [
+    {
+     "id": "u5nyd82",
+     "type": "Derelict Vessel",
+     "name": "Derelict Vessel Shatyr",
+     "orbit": 98,
+     "ang": 3.0850846890839305,
+     "desc": ""
+    },
+    {
+     "id": "0651smf",
+     "type": "Space Station",
+     "name": "Space Station Vekix",
+     "orbit": 154,
+     "ang": 0.8765056671677436,
+     "desc": ""
+    },
+    {
+     "id": "7nyr9uw",
+     "type": "Space Hulk",
+     "name": "Space Hulk Ulthargol",
+     "orbit": 236,
+     "ang": 1.3988723461580785,
+     "desc": ""
+    },
+    {
+     "id": "h4xdsg1",
+     "type": "Planet",
+     "name": "Mornox IV",
+     "orbit": 296,
+     "ang": 1.7313985079025906,
+     "desc": ""
+    },
+    {
+     "id": "cal6rpv",
+     "type": "Planet",
+     "name": "Mornox V",
+     "orbit": 380,
+     "ang": 5.0741762288425045,
+     "desc": ""
+    },
+    {
+     "id": "t2a1dx1",
+     "type": "Anomaly",
+     "name": "Anomaly Caeran",
+     "orbit": 455,
+     "ang": 3.5641118651845853,
+     "desc": ""
+    },
+    {
+     "id": "eoxyft1",
+     "type": "Gas Giant",
+     "name": "Mornox VII",
+     "orbit": 541,
+     "ang": 5.435536333041526,
+     "desc": ""
+    },
+    {
+     "id": "2mfck98",
+     "type": "Asteroid Field",
+     "name": "Asteroid Field Tyrva",
+     "orbit": 601,
+     "ang": 2.7238423815484385,
+     "desc": ""
+    }
+   ]
+  },
+  {
+   "id": "w664zqh",
+   "name": "Glaeva",
+   "desc": "",
+   "x": -1117.8779847470928,
+   "z": 123.24932568892177,
+   "h": -80,
+   "col": "#9fc4ff",
+   "bodies": [
+    {
+     "id": "m2k9sj6",
+     "type": "Planet",
+     "name": "Glaeva I",
+     "orbit": 87,
+     "ang": 1.095543243089775,
+     "desc": ""
+    },
+    {
+     "id": "eg3kg1t",
+     "type": "Planet",
+     "name": "Glaeva II",
+     "orbit": 162,
+     "ang": 1.1996907492612343,
+     "desc": ""
+    },
+    {
+     "id": "w5ksfeh",
+     "type": "Warp Rift",
+     "name": "Warp Rift Ranrandra",
+     "orbit": 251,
+     "ang": 6.1059359043629104,
+     "desc": ""
+    },
+    {
+     "id": "b2k8rt8",
+     "type": "Planet",
+     "name": "Glaeva IV",
+     "orbit": 345,
+     "ang": 4.884702332730947,
+     "desc": ""
+    },
+    {
+     "id": "d5qlwnc",
+     "type": "Planet",
+     "name": "Glaeva V",
+     "orbit": 414,
+     "ang": 6.277627963936889,
+     "desc": ""
+    },
+    {
+     "id": "peiqee5",
+     "type": "Space Station",
+     "name": "Space Station Noxshadra",
+     "orbit": 482,
+     "ang": 5.35845353995677,
+     "desc": ""
+    },
+    {
+     "id": "siokzbe",
+     "type": "Gas Giant",
+     "name": "Glaeva VII",
+     "orbit": 564,
+     "ang": 1.2554922753997446,
+     "desc": ""
+    },
+    {
+     "id": "and1fx2",
+     "type": "Gas Giant",
+     "name": "Glaeva VIII",
+     "orbit": 648,
+     "ang": 5.13710786753602,
+     "desc": ""
+    }
+   ]
+  },
+  {
+   "id": "03vczdc",
+   "name": "Vekcae",
+   "desc": "",
+   "x": -691.6494327292256,
+   "z": 1616.2908846237585,
+   "h": 150,
+   "col": "#9fc4ff",
+   "bodies": [
+    {
+     "id": "n2a79jx",
+     "type": "Planet",
+     "name": "Vekcae I",
+     "orbit": 85,
+     "ang": 6.007506677065387,
+     "desc": ""
+    },
+    {
+     "id": "2lphhbh",
+     "type": "Warp Rift",
+     "name": "Warp Rift Sharanur",
+     "orbit": 164,
+     "ang": 3.603808065085638,
+     "desc": ""
+    },
+    {
+     "id": "hxghjw8",
+     "type": "Planet",
+     "name": "Vekcae II",
+     "orbit": 252,
+     "ang": 5.065621080689286,
+     "desc": ""
+    },
+    {
+     "id": "7kpvx4e",
+     "type": "Planet",
+     "name": "Harmony",
+     "orbit": 326,
+     "ang": 0.5051739235507814,
+     "desc": "[Tier IV] [Slaanesh] [Artifact] \"Silence of The Dark Prince\"\n\nARTIFACT EFFECT: Add 1 to the deployment roll\n\nPLANET DESCRIPTION: The former stronghold of the Emperor's Children before it was shattered during the Legion Wars."
+    },
+    {
+     "id": "vl3hhcg",
+     "type": "Comet",
+     "name": "Comet Vekultyr",
+     "orbit": 372,
+     "ang": 3.3987951941434096,
+     "desc": ""
+    },
+    {
+     "id": "fofjk4s",
+     "type": "Space Station",
+     "name": "Space Station Khetyr",
+     "orbit": 429,
+     "ang": 0.23895685608540138,
+     "desc": ""
+    }
+   ]
+  },
+  {
+   "id": "owk8xov",
+   "name": "Golranash",
+   "desc": "",
+   "x": 2005.808030787499,
+   "z": -13.309883195907076,
+   "h": -70,
+   "col": "#9fc4ff",
+   "bodies": [
+    {
+     "id": "srndo1t",
+     "type": "Planet",
+     "name": "Golranash I",
+     "orbit": 70,
+     "ang": 2.155275156240678,
+     "desc": ""
+    },
+    {
+     "id": "aex9jwj",
+     "type": "Space Hulk",
+     "name": "Space Hulk Tharnox",
+     "orbit": 162,
+     "ang": 2.9543046292937394,
+     "desc": ""
+    },
+    {
+     "id": "jhv5b81",
+     "type": "Comet",
+     "name": "Comet Caetyr",
+     "orbit": 214,
+     "ang": 3.6029013034296344,
+     "desc": ""
+    },
+    {
+     "id": "rl4x2xw",
+     "type": "Space Station",
+     "name": "Space Station Tyrthar",
+     "orbit": 320,
+     "ang": 5.499324426884314,
+     "desc": ""
+    },
+    {
+     "id": "ltjw9b8",
+     "type": "Warp Rift",
+     "name": "Warp Rift Vanox",
+     "orbit": 349,
+     "ang": 4.434184243934243,
+     "desc": ""
+    },
+    {
+     "id": "avzo1m4",
+     "type": "Planet",
+     "name": "Golranash VI",
+     "orbit": 427,
+     "ang": 5.842208939769045,
+     "desc": ""
+    },
+    {
+     "id": "5jefpyt",
+     "type": "Planet",
+     "name": "Golranash VII",
+     "orbit": 496,
+     "ang": 0.4061217540631551,
      "desc": ""
     }
    ]
@@ -189,93 +1153,65 @@
    "id": "tz7byof",
    "name": "The Crimson Maelstrom",
    "desc": "",
-   "x": -200,
-   "z": -250,
-   "h": 0,
-   "r": 520,
+   "x": 425.77568500207826,
+   "z": -1110.0900804363264,
+   "h": -200,
+   "r": 1233,
    "color": "#ff2a4a"
   },
   {
    "id": "dd5d69s",
    "name": "Sea of Whispers",
    "desc": "",
-   "x": 1075.0008591444796,
-   "z": 49.35026551168937,
-   "h": 0,
-   "r": 805,
+   "x": 1068.0675617538834,
+   "z": 460.18524130739115,
+   "h": -200,
+   "r": 1183,
    "color": "#4a7bff"
   },
   {
    "id": "gmi5les",
    "name": "The Rotting Veil",
    "desc": "",
-   "x": -500,
-   "z": 600,
-   "h": 0,
-   "r": 380,
+   "x": -1075.4353416382587,
+   "z": -446.4186209329633,
+   "h": -200,
+   "r": 1122,
    "color": "#6fcf3a"
   },
   {
    "id": "sm5c7bn",
    "name": "Siren's Reach",
    "desc": "",
-   "x": 200,
-   "z": 650,
-   "h": 0,
-   "r": 340,
+   "x": -543.1018056688794,
+   "z": 1104.1635278797198,
+   "h": -200,
+   "r": 1154,
    "color": "#ff3fc8"
   }
  ],
  "vorts": [
   {
    "id": "zpcoyn9",
-   "name": "The Maw of Ruin",
+   "name": "The Eye of Terror",
    "desc": "",
-   "x": 100,
-   "z": -620,
-   "h": 0,
-   "r": 300,
+   "x": 10.078827525895733,
+   "z": 5.101330489170493,
+   "h": -50,
+   "r": 231,
+   "color": "#8a4bff"
+  },
+  {
+   "id": "59nd9ae",
+   "name": "Screaming Vortex",
+   "desc": "",
+   "x": 1006.2705010502323,
+   "z": -218.3490520910109,
+   "h": -125,
+   "r": 102,
    "color": "#8a4bff"
   }
  ],
- "fleets": [
-  {
-   "id": "5zokgdp",
-   "player": "Commander Voss",
-   "al": "Khorne",
-   "color": "#ff7a00",
-   "x": -380,
-   "z": 200,
-   "h": 0,
-   "dock": {
-    "t": "body",
-    "id": "qw8mbyg",
-    "sid": "8hsihjn"
-   }
-  },
-  {
-   "id": "k63acmb",
-   "player": "Ilyria",
-   "al": "Tzeentch",
-   "color": "#7fd0ff",
-   "x": 300,
-   "z": -250,
-   "h": 20
-  },
-  {
-   "id": "y8j8aqb",
-   "player": "Stanky Dude",
-   "al": "Nurgle",
-   "color": "#ffffff",
-   "x": 89.2531295456962,
-   "z": -15.739844662949622,
-   "h": 0,
-   "dock": {
-    "t": "body",
-    "id": "tqjbaku",
-    "sid": "0imbpyu"
-   }
-  }
- ],
+ "fleets": [],
  "battles": []
 }
