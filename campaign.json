@@ -1216,8 +1216,8 @@
  "fleets": [
   {
    "id": "4v5v4pp",
-   "player": "Coldforge Vashtorr",
-   "al": "Tzeentch",
+   "player": "Caleb",
+   "al": "Chaos Undivided",
    "color": "#ffffff",
    "x": 343.8983079679573,
    "z": -55.27679282534973,
@@ -1230,8 +1230,8 @@
   },
   {
    "id": "c8unrtd",
-   "player": "Brotherhood of Lethe",
-   "al": "Undivided",
+   "player": "Dan",
+   "al": "Chaos Undivided",
    "color": "#ffffff",
    "x": 201.62110436377134,
    "z": 173.68907078063057,
@@ -1240,6 +1240,132 @@
     "t": "body",
     "id": "i9iw8t4",
     "sid": "l5vdozu"
+   }
+  },
+  {
+   "id": "1zbt9cb",
+   "player": "Hector",
+   "al": "Da Mekpocalypse",
+   "color": "#ffffff",
+   "x": -134.72455132266725,
+   "z": -208.98364578795304,
+   "h": 0,
+   "dock": {
+    "t": "star",
+    "id": "di3xsjc",
+    "sid": ""
+   }
+  },
+  {
+   "id": "tlgf1bu",
+   "player": "Alex",
+   "al": "Da Mekpocalypse",
+   "color": "#ffffff",
+   "x": -188.29931881080424,
+   "z": -86.8254831251038,
+   "h": 0,
+   "dock": {
+    "t": "star",
+    "id": "di3xsjc",
+    "sid": ""
+   }
+  },
+  {
+   "id": "scxjlfr",
+   "player": "Wyatt",
+   "al": "Da Mekpocalypse",
+   "color": "#ffffff",
+   "x": -372.20845042999713,
+   "z": -89.65231372816564,
+   "h": 0,
+   "dock": {
+    "t": "star",
+    "id": "di3xsjc",
+    "sid": ""
+   }
+  },
+  {
+   "id": "rfsdwxw",
+   "player": "Faeolan",
+   "al": "Chaos Undivided",
+   "color": "#ffffff",
+   "x": 291.8985007380194,
+   "z": 231.07711852575505,
+   "h": 0,
+   "dock": {
+    "t": "star",
+    "id": "l5vdozu",
+    "sid": ""
+   }
+  },
+  {
+   "id": "4u81qys",
+   "player": "Pugs",
+   "al": "Khorne",
+   "color": "#ffffff",
+   "x": 60.814328205204674,
+   "z": 300.14187750202314,
+   "h": 0,
+   "dock": {
+    "t": "star",
+    "id": "c88f87u",
+    "sid": ""
+   }
+  },
+  {
+   "id": "qbgt0ts",
+   "player": "Liam",
+   "al": "Slaanesh",
+   "color": "#ffffff",
+   "x": 106.12334213208521,
+   "z": 389.90981009627507,
+   "h": 0,
+   "dock": {
+    "t": "star",
+    "id": "l8pq9nc",
+    "sid": ""
+   }
+  },
+  {
+   "id": "zky2i33",
+   "player": "Adissapointment",
+   "al": "Slaanesh",
+   "color": "#ffffff",
+   "x": -37.54773988691045,
+   "z": 343.82866437697066,
+   "h": 0,
+   "dock": {
+    "t": "star",
+    "id": "l8pq9nc",
+    "sid": ""
+   }
+  },
+  {
+   "id": "txwx0kl",
+   "player": "Joestir",
+   "al": "Nurgle's Nimrods",
+   "color": "#ffffff",
+   "x": 464.0662851605276,
+   "z": 413.9074094932092,
+   "h": 0,
+   "dock": {
+    "t": "star",
+    "id": "i2pej5d",
+    "sid": ""
+   }
+  },
+  {
+   "id": "dks36bc",
+   "player": "Durin",
+   "al": "Nurgle's Nimrods",
+   "color": "#ffffff",
+   "x": 545.3283963505751,
+   "z": 579.0783768654996,
+   "h": 0,
+   "dock": {
+    "t": "star",
+    "id": "i2pej5d",
+    "sid": ""
    }
   }
  ],
@@ -1280,5 +1406,24 @@
    "loc": "b:u9325ni:svk5t8p",
    "locName": "Xana (Veshra)"
   }
- ]
+ ],
+ "cfg": {
+  "al": {
+   "Unaligned": "#9aa4ad",
+   "Chaos Undivided": "#f0c040",
+   "Tzeentch": "#3a7bff",
+   "Slaanesh": "#ff3fc8",
+   "Khorne": "#ff2a2a",
+   "Nurgle's Nimrods": "#b6ee7d",
+   "Da Mekpocalypse": "#03a786"
+  },
+  "ar": [
+   "Chaos Space Marines",
+   "Death Guard",
+   "Thousand Sons",
+   "World Eaters",
+   "Emperor's Children",
+   "Orks"
+  ]
+ }
 }
