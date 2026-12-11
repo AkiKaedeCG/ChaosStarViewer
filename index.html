@@ -41,8 +41,8 @@ label{display:block;margin:5px 0;color:var(--d);font-size:10px;text-transform:up
 <script src="campaign.js"></script>
 <script>
 const FOV=900,$=id=>document.getElementById(id),cv=$('cv'),g=cv.getContext('2d');
-const AL={Unaligned:'#9aa4ad',Undivided:'#f0c040',Tzeentch:'#3a7bff',Slaanesh:'#ff3fc8',Khorne:'#ff2a2a',Nurgle:'#6fcf3a'};
-const AR=["Adepta Sororitas","Adeptus Custodes","Adeptus Mechanicus","Aeldari","Astra Militarum","Black Templars","Blood Angels","Chaos Daemons","Chaos Knights","Chaos Space Marines","Dark Angels","Death Guard","Deathwatch","Drukhari","Emperor's Children","Genestealer Cults","Grey Knights","Imperial Agents","Imperial Knights","Leagues of Votann","Necrons","Orks","Space Marines","Space Wolves","Thousand Sons","T'au Empire","Tyranids","World Eaters"];
+const DEF_AL={Unaligned:'#9aa4ad',Undivided:'#f0c040',Tzeentch:'#3a7bff',Slaanesh:'#ff3fc8',Khorne:'#ff2a2a',Nurgle:'#6fcf3a'},AL={...DEF_AL};
+const DEF_AR=["Chaos Space Marines","Death Guard","Thousand Sons","World Eaters","Emperor's Children","Orks"],AR=[...DEF_AR];
 const BT=['Planet','Gas Giant','Asteroid Field','Comet','Space Station','Space Hulk','Anomaly','Warp Rift','Derelict Vessel'];
 const BC={'Planet':'#6fb4ff','Gas Giant':'#ffb86f','Asteroid Field':'#b0a090','Comet':'#bff4ff','Space Station':'#8fffc0','Space Hulk':'#c8a080','Anomaly':'#ff8cff','Warp Rift':'#d070ff','Derelict Vessel':'#ff9090'};
 const SC=['#ffd27a','#ff9a5a','#9fc4ff','#fff1c9','#ff6a6a','#c9a0ff'],NC=['#ff2a4a','#4a7bff','#6fcf3a','#ff3fc8','#ffb020','#a060ff'];
@@ -71,7 +71,8 @@ function demo(){S={name:'Untitled Campaign',stars:[],nebs:[],vorts:[],fleets:[],
  [a,b,c].forEach(s=>{for(let i=0;i<4;i++)s.bodies.push(mkBody(s,i?undefined:'Planet'))});a.desc='A dying hive-star on the edge of the storm.';
  [['The Crimson Maelstrom',-200,-250,520,0],['Sea of Whispers',600,-100,420,1],['The Rotting Veil',-500,600,380,2],['Siren\'s Reach',200,650,340,3]].forEach(n=>S.nebs.push({id:uid(),name:n[0],desc:'',x:n[1],z:n[2],h:0,r:n[3],color:NC[n[4]]}));
  S.vorts.push({id:uid(),name:'The Maw of Ruin',desc:'',x:100,z:-620,h:0,r:300,color:'#8a4bff'});S.fleets.push({id:uid(),player:'Commander Voss',al:'Khorne',color:'#ff7a00',x:-380,z:200,h:0},{id:uid(),player:'Ilyria',al:'Tzeentch',color:'#7fd0ff',x:300,z:-250,h:20})}
-function fix(){S.name=S.name||'';['stars','nebs','vorts','fleets','battles'].forEach(k=>S[k]=S[k]||[]);S.stars.forEach(s=>s.bodies=s.bodies||[]);if(focus&&!S.stars.find(s=>s.id==focus))focus=null;if(sel&&!cur())sel=null}
+function applyCfg(){let c=S.cfg;for(const k in AL)delete AL[k];Object.assign(AL,c.al);AR.length=0;AR.push(...c.ar)}
+function fix(){S.name=S.name||'';if(!S.cfg||!S.cfg.al||!S.cfg.al.Unaligned)S.cfg={al:{...DEF_AL},ar:[...DEF_AR]};if(!Array.isArray(S.cfg.ar))S.cfg.ar=[...DEF_AR];applyCfg();['stars','nebs','vorts','fleets','battles'].forEach(k=>S[k]=S[k]||[]);S.stars.forEach(s=>s.bodies=s.bodies||[]);S.fleets.forEach(f=>{if(!AL[f.al])f.al='Unaligned'});if(focus&&!S.stars.find(s=>s.id==focus))focus=null;if(sel&&!cur())sel=null}
 function snap(){let j=JSON.stringify(S);if(un[un.length-1]!==j){un.push(j);if(un.length>80)un.shift();re=[]}}
 function undo(){if(!un.length)return;re.push(JSON.stringify(S));S=JSON.parse(un.pop());fix();refresh()}
 function redo(){if(!re.length)return;un.push(JSON.stringify(S));S=JSON.parse(re.pop());fix();refresh()}
